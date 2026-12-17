@@ -47,10 +47,6 @@ Illustrative example of what `resource_tracker.txt` contains (your values will b
 }
 ```
 
-## Known issue
-
-The EC2 part currently uses a `jq` filter ending in `.InstanceId[]`, which fails because an instance ID is a single string, not a list. The S3, Lambda, and IAM sections still run. Removing the trailing `[]` from that filter fixes the EC2 list.
-
 ## Author
 
 Sai Prathyusha Danthuluri
