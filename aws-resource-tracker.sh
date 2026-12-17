@@ -20,7 +20,7 @@ set -x
 
 #list ec2 instances
 echo "print list of ec2 instances"
-aws ec2 describe-instances | jq '.Reservations[] .Instances[] .InstanceId[]' > resource_tracker.txt
+aws ec2 describe-instances | jq '.Reservations[] .Instances[] .InstanceId' > resource_tracker.txt
 
 #list s3 buckets
 echo "print list of s3 buckets"
